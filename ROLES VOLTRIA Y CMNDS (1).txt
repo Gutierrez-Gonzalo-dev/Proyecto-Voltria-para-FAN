@@ -1,0 +1,27 @@
+COMANDOS TERMINAL PYTHON TKINTER
+ python -m pip install PyMySQL bcrypt
+
+ pip install tkintermapview
+
+Administrador
+salas.r.micaela@gmail.com
+
+VoltriaDemo2026!
+
+
+USUARIO
+luna.r.leo@gmail.com
+
+VoltriaDemo2026!
+
+
+COORDINADOR
+alex123corz@gmail.com
+
+VoltriaDemo2026!
+
+
+VOLUNTARIO
+rojas.v.ana@hotmail.com
+
+VoltriaDemo2026!

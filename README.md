@@ -7,3 +7,27 @@ Es un sistema centralizado en apoyar el registro de voluntariado para FAN, con e
 - Guardia Juchani Angel Gabriel (*Developer*) [@gabrielbeeprime12](https://github.com/gabrielbeeprime12)
 - Gutierrez Gutierrez Gonzalo Richard (*Developer*) [@Gutierrez-Gonzalo-dev](https://github.com/Gutierrez-Gonzalo-dev)
 - Valdivia Huarachi Carlos Ignacio (*Scrum Master*) [@IgnacioValGit](https://github.com/IgnacioValGit)
+
+## Indice
+
+- [Descripción](#descripción)
+- [Funcionalidades](#funcionalidades)
+- [Tecnologías](#tecnologías)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Requisitos](#requisitos)
+- [Instalación](#instalación)
+- [Base de datos](#base-de-datos)
+- [Configuración de la conexión](#configuración-de-la-conexión)
+- [Ejecución](#ejecución)
+- [Usuarios de prueba](#usuarios-de-prueba)
+- [Pruebas](#pruebas)
+- [Reportes](#reportes)
+- [Estado de desarrollo](#estado-de-desarrollo)
+- [Equipo](#equipo)
+- [Documentación](#documentación)
+
+## Descripción
+
+Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturaleza (FAN), para: centralizar solicitudes, actividades, inscripciones, asistencia y antecedenete territoriales, con perfiles diferenciados, reportes y bitacora.
+
+## Funcionalidades

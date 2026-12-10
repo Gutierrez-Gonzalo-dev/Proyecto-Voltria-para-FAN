@@ -6,7 +6,7 @@ Es un sistema centralizado en apoyar el registro de voluntariado para FAN, con e
 - [Autores](#autores)
 - [Descripción](#descripción)
 - [Funcionalidades](#funcionalidades)
-- [Tecnologías](#tecnologías)
+- [Programas](#programas)
 - [Estructura del proyecto](#estructura-del-proyecto)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)
@@ -28,6 +28,33 @@ Es un sistema centralizado en apoyar el registro de voluntariado para FAN, con e
 
 ## Descripción
 
-Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturaleza (FAN), para: centralizar solicitudes, actividades, inscripciones, asistencia y antecedenete territoriales, con perfiles diferenciados, reportes y bitacora.
+Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturaleza (FAN): centraliza solicitudes, actividades, inscripciones, asistencia y antecedenete territoriales, con perfiles diferenciados, reportes y bitacora.
 
 ## Funcionalidades
+
+- inicio de sesion y cierre de sesion
+- Comprobacion mediante la conexion a MySQL desde la misma interfaz
+- Registro de los voluntariados
+- Gestionar solicitudes
+- Gestionar capacitaciones
+- Gestionar salas
+- Gestionar actividades
+- Gestionar zonas
+- Resumenes de participantes
+- Historial de capacitaciones
+- paneles de zonas afectadas, graficas ambientales, lugares de las capacitaciones y panorama ambiental
+- Registro de asistencia
+
+## Programas
+
+| Programas | Funcion |
+| --- | --- |
+| Python 3.2026.3.2 | Desarrollo del sistema VOLTRIA |
+| Tkinter | interfaz grafica de escritorio |
+| PyMySQL / MariaDB|  Conexion con MySQL |
+| MariaDB 10.11.16 | Motor de base de datos |
+| CSV | Exportacion de reportes |
+| XAMPP | Ejecucion de scripts SQL |
+
+## Estructura del proyecto
+|

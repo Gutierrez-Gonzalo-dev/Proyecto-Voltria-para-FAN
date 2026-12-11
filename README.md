@@ -14,12 +14,8 @@ Es un sistema centralizado en apoyar el registro de voluntariado para FAN, con e
 - [Configuración de la conexión](#configuración-de-la-conexión)
 - [Ejecución](#ejecución)
 - [Usuarios de prueba](#usuarios-de-prueba)
-- [Pruebas](#pruebas)
 - [Reportes](#reportes)
-- [Aplicación matemática](#aplicación-matemática)
-- [Metodología y alcance social](#metodología-y-alcance-social)
 - [Estado de desarrollo](#estado-de-desarrollo)
-- [Equipo](#equipo)
 - [Documentación](#documentación)
 ## Autores
 

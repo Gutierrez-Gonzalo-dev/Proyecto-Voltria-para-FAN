@@ -6,7 +6,7 @@ Es un sistema centralizado en apoyar el registro de voluntariado para FAN, con e
 - [Autores](#autores)
 - [Descripción](#descripción)
 - [Funcionalidades](#funcionalidades)
-- [Programas](#programas)
+- [Tecnologías](#tecnologías)
 - [Estructura del proyecto](#estructura-del-proyecto)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)
@@ -16,9 +16,11 @@ Es un sistema centralizado en apoyar el registro de voluntariado para FAN, con e
 - [Usuarios de prueba](#usuarios-de-prueba)
 - [Pruebas](#pruebas)
 - [Reportes](#reportes)
+- [Aplicación matemática](#aplicación-matemática)
+- [Metodología y alcance social](#metodología-y-alcance-social)
 - [Estado de desarrollo](#estado-de-desarrollo)
+- [Equipo](#equipo)
 - [Documentación](#documentación)
-
 ## Autores
 
 - Alfaro Callata Leonardo Fabián (*Product Owner*)  [@lxooamx](https://github.com/lxooamx) 
@@ -33,15 +35,15 @@ Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturale
 ## Funcionalidades
 
 - inicio de sesion y cierre de sesion
+- Solicitudes de ingreso al voluntariado y resolucion administrativa
 - Comprobacion mediante la conexion a MySQL desde la misma interfaz
 - Registro de los voluntariados
-- Gestionar solicitudes
-- Gestionar capacitaciones
-- Gestionar salas
-- Gestionar actividades
-- Gestionar zonas
-- Resumenes de participantes
-- Historial de capacitaciones
+- Gestionar solicitudes, capacitaciones, salas, actividades, zonas
+- Pogramacion y actualizaciones de las capacitacion con validacion fechas, capacidad de salas y cupos
+- Dashboard diferentes por perfil y indicadores de participacion
+- Mapa interactivo con capas de capacitaciones, salas y alertas según permisos; apertura externa en Google Maps.
+- Gráficas históricas de superficie quemada en Bolivia, Santa Cruz y San Ignacio de Velasco.
+- Reportes filtrados y exportación CSV.
 - paneles de zonas afectadas, graficas ambientales, lugares de las capacitaciones y panorama ambiental
 - Registro de asistencia
 

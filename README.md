@@ -1,4 +1,4 @@
-# Proyecto Voltria para la FUNDACION AMIGOS DE LA NATURALEZA (FAN)
+# Proyecto Voltria para la FUNDACIÓN AMIGOS DE LA NATURALEZA (FAN)
 
 Es un sistema centralizado en apoyar el registro de voluntariado para FAN, con el fin de tener un mejor control sobre el mismo. Implementa también un sistema de control de registro de alertas y actividades en la fundación, facilitando la organización y la gestión del personal allegado a la fundación.
 

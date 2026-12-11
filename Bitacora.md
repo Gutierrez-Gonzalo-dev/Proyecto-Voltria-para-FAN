@@ -60,12 +60,48 @@ Se designo el Caso y el proyecto:
 
 - Se hizo una miniexposicion sobre FAN
 - Se siguio modificando el codigo para MySQL
+- Se inserto datos de prueba para la base de datos
 - Se siguio elaborando el codigo en tkinter
 - Se hicieron las pruebas de la conexion entre el codigo de python  y la base de datos
   
 ## 18 de Noviembre 
 
 - Se presento la base de datos
+- Se establecieron restricciones `NOT NULL` en campos que requieren obligatoriamente información.
 - Se presento el tkinter
 - Se realizo con exito la conexion entre la base de datos y el codigo
-- 
+- Se tomo las consideraciones correspondientes
+- Se actualizo la base de datos
+
+## 19 de Noviembre
+
+- Se presento la Base de datos en tablas
+- Se añadio `TIMESTAMP` para actualizar en la hora y fecha exacta para la modificacion de registro
+- Se añadio la tabla `usuario` en la base de datos
+- Se añadio para que el `usuario` sea aceptado su solicitud para ser voluntario
+
+## 20 de Noviembre
+
+- Se presento la base de datos y actualizada
+- Se asigno poner 5 datos por cada tabla a la base de datos
+- Se añadio que las contraseñas sean solo de 8 caracteres
+- Se añadio los Campos obligatorios
+
+## 22 de Noviembre
+
+- Se sube el informe actualizado hasta la base de datos relacional
+- borramos unas tablas adicionales que pusimos en base de datos
+
+## 23 de noviembre
+
+- Presentacion de lo Objetivos generales y Objetivos Especificos con el logo de la Fundacion y el nombre del grupo (Hito de Aventura)
+- Identificacion de las ODS
+- Se envia el informe actualizado
+
+## 24 de noviembre
+
+- Se da explicacion sobre la viabilidad economica
+- Se hace una actividad sobre datos ficticios para la clase
+- Se presenta la actividad
+- Se añade 4 roles para voltria `Administrador`, `Coordinador`, `voluntario`, `Usuario`
+

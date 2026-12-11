@@ -64,15 +64,16 @@ Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturale
 
 ## Estructura del proyecto
 
-Distribución propuesta para publicar los archivos recibidos, conservando sus nombres:
-
+```text
 VOLTRIA-ECO/
 ├── README.md
 ├── VOLTRIA_TKINTER_FINAL (2).py       # Aplicación principal
 ├── VOLTRIA_BD_COMPLETA_CORREGIDA(2).sql # Esquema y datos de demostración
 ├── VOLTRIA Informe.docx             # Informe académico
-├── voltria_login_bg.jpg             # Fondo opcional (si está disponible)
-└── voltria_logo.png                 # Logo opcional (si está disponible)
+├── voltria_login_bg.jpg             
+└── voltria_logo.png                 
+```
+
 
 ### Arquitectura MVC
 
@@ -99,7 +100,12 @@ python -m pip install pymysql bcrypt pillow tkintermapview tkcalendar
 
 ## Instalación
 
-1. Descarga los archivos del repositorio mediante **Code → Download ZIP** y extrae el contenido en una carpeta. Alternativamente, utiliza `git clone` con la URL de tu repositorio una vez publicado.
+1. entra al repositorio
+
+```bash
+git clone 
+cd Proyecto-Voltria-para-FAN
+   
 2. Abre una terminal en la carpeta extraída.
 3. Instala las dependencias:
 
@@ -107,21 +113,19 @@ python -m pip install pymysql bcrypt pillow tkintermapview tkcalendar
    python -m pip install pymysql bcrypt pillow tkintermapview tkcalendar
    ```
 
-4. Inicia el servicio MySQL/MariaDB en XAMPP. Inicia Apache si vas a utilizar phpMyAdmin.
+4. Inicia el XAMPP. Inicia Apache Y MySQL.
 5. Importa el archivo SQL como se explica a continuación.
 
 ## Base de datos
 
-El esquema se llama `voltria`. El script completo crea la base y sus tablas, carga datos sintéticos e incorpora claves primarias, claves foráneas, índices, restricciones, 25 triggers y una vista de auditoría.
+La Base de datos se llama `voltria`. El script completo crea la base y sus tablas, carga datos sintéticos e incorpora claves primarias, claves foráneas, índices, restricciones, 25 triggers y una vista de auditoría.
 
-### Importar el esquema y los datos
+### Importar  la base de datos
 
 1. Abre `http://localhost/phpmyadmin/`.
-2. Comprueba que no exista una instalación anterior con tablas en `voltria`.
 3. En la opción **Importar**, selecciona `VOLTRIA_BD_COMPLETA_CORREGIDA(2).sql`.
 4. Ejecuta la importación completa y verifica que aparezcan las nueve tablas y la vista.
 
-> El archivo está diseñado para una base vacía. No elimina tablas existentes y no debe importarse repetidamente encima de una instalación anterior. Realiza un respaldo antes de cualquier reinicialización.
 
 | Tabla | Descripción |
 |---|---|
@@ -134,7 +138,7 @@ El esquema se llama `voltria`. El script completo crea la base y sus tablas, car
 | `actividad` | Capacitaciones, fechas y cupos |
 | `inscripcion` | Participación y asistencia |
 | `bitacora` | Historial de operaciones |
-| `v_bitacora_lectura` | Vista SQL de consulta de auditoría (no es una tabla física) |
+
 
 ## Integridad e auditoria
 
@@ -159,14 +163,12 @@ El programa lee variables de entorno y, en Windows con XAMPP local, intenta iden
 Ejemplo en PowerShell (sustituye los valores por los de tu instalación):
 
 ```powershell
-:VOLTRIA_DB_HOST = "127.0.0.1"
-:VOLTRIA_DB_PORT = "3306"
-:VOLTRIA_DB_USER = "root"
-:VOLTRIA_DB_PASSWORD = ""
-:VOLTRIA_DB_NAME = "voltria"
+"VOLTRIA_DB_HOST" = "127.0.0.1"
+"VOLTRIA_DB_PORT" = "3306"
+"VOLTRIA_DB_USER" = "root"
+"VOLTRIA_DB_PASSWORD" = ""
+"VOLTRIA_DB_NAME" = "voltria"
 ```
-
-La configuración de root sin contraseña es únicamente un ejemplo local. Para una instalación institucional, utiliza una cuenta SQL con privilegios mínimos y contraseña segura. No publiques credenciales reales.
 
 ## Ejecución
 
@@ -194,12 +196,8 @@ El esquema contempla cinco valores de rol: `Usuario`, `Voluntario`, `Coordinador
 | Voluntario | Participación, inscripciones y consulta de actividades propias |
 | Coordinador | Capacitaciones, asignación y asistencia |
 | Admin | Gestión administrativa y auditoría |
-| Superadmin | Perfil administrativo contemplado en el código y esquema |
 
 El SQL incluye cuentas de demostración con hashes bcrypt, no contraseñas en texto plano. Solicita al responsable del proyecto las credenciales de demostración autorizadas. El registro general utiliza Gmail; los perfiles institucionales usan el dominio de demostración `@voltria.eco.bo`, que no representa un servicio de correo operativo.
-
-Los registros iniciales incluyen 22 cuentas, 15 perfiles de voluntariado, 15 solicitudes, 10 zonas, 10 alertas, 17 salas, 20 actividades y 48 inscripciones. La bitácora comienza vacía. Son datos de demostración, no registros institucionales verificados. Antes de publicar el SQL, comprueba que todos los datos personales sean ficticios y que no existan credenciales reales.
-
 
 ## Reportes
 

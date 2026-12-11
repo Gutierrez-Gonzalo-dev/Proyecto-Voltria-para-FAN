@@ -50,8 +50,22 @@ Se designo el Caso y el proyecto:
 ## 16 de Noviembre
 
 - Se presento los Requerimiento Funcionales y No Funcionales
-- dio mas detalles de la presentacion del Informe en APA 6
+- Dio mas detalles de la presentacion del Informe en APA 6
 - Se elaboro el informe en APA 6
 - Se empezo hacer los codigos del programa en Python en el programa de PyCharm
-- 
+- Se envio el Informe de APA 6
+- Se elaboro el codigo en tkinter del programa
 
+## 17 de Noviembre
+
+- Se hizo una miniexposicion sobre FAN
+- Se siguio modificando el codigo para MySQL
+- Se siguio elaborando el codigo en tkinter
+- Se hicieron las pruebas de la conexion entre el codigo de python  y la base de datos
+  
+## 18 de Noviembre 
+
+- Se presento la base de datos
+- Se presento el tkinter
+- Se realizo con exito la conexion entre la base de datos y el codigo
+- 

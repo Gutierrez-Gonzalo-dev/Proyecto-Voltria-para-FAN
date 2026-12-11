@@ -47,9 +47,9 @@ Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturale
 - paneles de zonas afectadas, graficas ambientales, lugares de las capacitaciones y panorama ambiental
 - Registro de asistencia
 
-## Programas
+##  Tecnologías
 
-| Programas | Funcion |
+| Tecnologia | Funcion |
 |---|---|
 | Python 3.10+ (recomendado) | Lógica y desarrollo de la aplicación |
 | Tkinter / ttk | Interfaz gráfica de escritorio |
@@ -67,6 +67,7 @@ Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturale
 
 
 ## Estructura del proyecto
+
 Distribución propuesta para publicar los archivos recibidos, conservando sus nombres:
 
 VOLTRIA-ECO/
@@ -76,7 +77,16 @@ VOLTRIA-ECO/
 ├── VOLTRIA Informe.docx             # Informe académico
 ├── voltria_login_bg.jpg             # Fondo opcional (si está disponible)
 └── voltria_logo.png                 # Logo opcional (si está disponible)
-## Arquitectura
+
+### Arquitectura MVC
+
+| Componente | Clase | Responsabilidad |
+|---|---|---|
+| Modelo | `ModeloVoltria` | Persistencia, reglas de negocio y auditoría |
+| Controlador | `ControladorVoltria` | Sesión, validaciones y coordinación |
+| Vista | `Voltria` | Ventanas, formularios, gráficas y navegación |
+| Transacciones | `TransaccionMySQL` | Apertura de conexión, commit, rollback y cierre |
+
 ## Requisitos
 
 - Python 3.10 o posterior recomendado; Tkinter disponible.
@@ -130,19 +140,94 @@ El esquema se llama `voltria`. El script completo crea la base y sus tablas, car
 | `bitacora` | Historial de operaciones |
 | `v_bitacora_lectura` | Vista SQL de consulta de auditoría (no es una tabla física) |
 
-```mermaid
-erDiagram
-    usuario ||--o| voluntario : tiene
-    usuario o|--o{ solicitud : revisa
-    usuario o|--o{ bitacora : registra
-    voluntario ||--o{ solicitud : presenta
-    voluntario ||--o{ inscripcion : realiza
-    actividad ||--o{ inscripcion : recibe
-    zona ||--o{ alerta : contiene
-    zona ||--o{ sala : contiene
-    zona ||--o{ actividad : ubica
-    sala ||--o{ actividad : aloja
-    alerta o|--o{ actividad : relaciona
+## Integridad e auditoria
+
+- Unicidad de correos, identificaciones y combinación actividad-voluntario.
+- Relación compuesta entre sala y zona de una capacitación.
+- Validaciones de cupo, capacidad, estado, fechas y coordenadas en el programa.
+- Consultas parametrizadas y transacciones con confirmación o reversión.
+- Triggers para registrar inserciones, actualizaciones y eliminaciones en las entidades auditadas; identificación del actor mediante un disparador de bitácora.
+  
+## Configuración de la conexión
+
+El programa lee variables de entorno y, en Windows con XAMPP local, intenta identificar el puerto desde `mysql/bin/my.ini` si no se indicó uno explícitamente.
+
+| Variable | Valor predeterminado |
+|---|---|
+| `VOLTRIA_DB_HOST` | `127.0.0.1` |
+| `VOLTRIA_DB_PORT` | `3306` o puerto detectado de XAMPP |
+| `VOLTRIA_DB_USER` | `root` |
+| `VOLTRIA_DB_PASSWORD` | Vacío |
+| `VOLTRIA_DB_NAME` | `voltria` |
+
+Ejemplo en PowerShell (sustituye los valores por los de tu instalación):
+
+```powershell
+:VOLTRIA_DB_HOST = "127.0.0.1"
+:VOLTRIA_DB_PORT = "3306"
+:VOLTRIA_DB_USER = "root"
+:VOLTRIA_DB_PASSWORD = ""
+:VOLTRIA_DB_NAME = "voltria"
 ```
-## Integrid
+
+La configuración de root sin contraseña es únicamente un ejemplo local. Para una instalación institucional, utiliza una cuenta SQL con privilegios mínimos y contraseña segura. No publiques credenciales reales.
+
+## Ejecución
+
+Desde la carpeta del proyecto:
+
+```bash
+python "VOLTRIA_TKINTER_FINAL (2).py"
+```
+
+En Windows también puedes utilizar:
+
+```powershell
+py "VOLTRIA_TKINTER_FINAL (2).py"
+```
+
+El flujo comienza con la pantalla de acceso y continúa hacia el dashboard y los módulos autorizados según el perfil autenticado.
+
+## Usuarios de prueba
+
+El esquema contempla cinco valores de rol: `Usuario`, `Voluntario`, `Coordinador`, `Admin` y `Superadmin`. El informe describe cuatro perfiles principales de interfaz; Superadmin comparte funcionalidades administrativas autorizadas.
+
+| Rol | Función principal |
+|---|---|
+| Usuario | Consulta ambiental y solicitud de voluntariado |
+| Voluntario | Participación, inscripciones y consulta de actividades propias |
+| Coordinador | Capacitaciones, asignación y asistencia |
+| Admin | Gestión administrativa y auditoría |
+| Superadmin | Perfil administrativo contemplado en el código y esquema |
+
+El SQL incluye cuentas de demostración con hashes bcrypt, no contraseñas en texto plano. Solicita al responsable del proyecto las credenciales de demostración autorizadas. El registro general utiliza Gmail; los perfiles institucionales usan el dominio de demostración `@voltria.eco.bo`, que no representa un servicio de correo operativo.
+
+Los registros iniciales incluyen 22 cuentas, 15 perfiles de voluntariado, 15 solicitudes, 10 zonas, 10 alertas, 17 salas, 20 actividades y 48 inscripciones. La bitácora comienza vacía. Son datos de demostración, no registros institucionales verificados. Antes de publicar el SQL, comprueba que todos los datos personales sean ficticios y que no existan credenciales reales.
+
+
+## Reportes
+
+El módulo de reportes permite filtrar por zona, estado de la capacitación y rango de fechas. La exportación CSV contiene actividad, zona, fecha, estado, cupo, inscripciones confirmadas, asistentes y porcentaje de asistencia.
+
+Los archivos CSV pueden abrirse con Excel u otras herramientas de hojas de cálculo.
+
+## Estado de desarrollo
+
+| Componente | Estado |
+|---|---|
+| Autenticación, roles, voluntariado y solicitudes | Implementado en código |
+| Salas, capacitaciones, inscripciones y asistencia | Implementado en código |
+| Alertas manuales, mapas y estadísticas | Implementado en código |
+| Reportes CSV y bitácora | Implementado en código |
+| Importación masiva de alertas CSV | Mejora futura según el informe |
+| Pruebas integrales con MariaDB, concurrencia y recuperación | Pendientes de verificación documentada |
+| Integración ambiental en tiempo real y versión web/móvil | Fuera del alcance actual / posibles mejoras |
+
+Las actividades de demostración tienen fechas de noviembre y diciembre de 2026. Para probar nuevas inscripciones después de esas fechas, programa una actividad futura con inscripciones abiertas desde un perfil autorizado.
+
+
+## Documentación
+
+
+
 

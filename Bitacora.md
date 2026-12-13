@@ -105,3 +105,29 @@ Se designo el Caso y el proyecto:
 - Se presenta la actividad
 - Se añade 4 roles para voltria `Administrador`, `Coordinador`, `voluntario`, `Usuario`
 
+## 27 de noviembre 
+
+- Se añade la idea de hacer un mapa interactivo
+- Se añade `tkcalendar`
+- Se añade a la base de datos `Timestamp`
+- Se hashea las contraeñas por byscript
+
+## 30 de diciembre
+
+- Se presenta de  manera oficial todos las ODS que estaran en el proyecto
+
+
+## 1 de diciembre
+
+- Viabilidad de Negocio entregado de manera corregida
+
+## 3 de diciembre 
+
+- Se añadio la tabla Salas a la base de datos
+- Se presenta el programa mas completo con mapas interactivos, la base de datos mas completa
+
+## 8 de diciembre
+
+- Se presenta las gradicas identificables
+- Se presenta las diapositivas de la presentacion
+- presentacion de la predefensa

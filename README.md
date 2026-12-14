@@ -118,7 +118,7 @@ cd Proyecto-Voltria-para-FAN
 
 ## Base de datos
 
-La Base de datos se llama `voltria`. El script completo crea la base y sus tablas, carga datos sintéticos e incorpora claves primarias, claves foráneas, índices, restricciones, 25 triggers y una vista de auditoría.
+La Base de datos se llama `voltria (3)`. El script completo crea la base y sus tablas, carga datos sintéticos e incorpora claves primarias, claves foráneas, índices, restricciones, 25 triggers y una vista de auditoría.
 
 ### Importar  la base de datos
 
@@ -175,13 +175,13 @@ Ejemplo en PowerShell (sustituye los valores por los de tu instalación):
 Desde la carpeta del proyecto:
 
 ```bash
-python "VOLTRIA_TKINTER_FINAL (2).py"
+python "VOLTRIA_TKINTER_FINAL .py"
 ```
 
 En Windows también puedes utilizar:
 
 ```powershell
-py "VOLTRIA_TKINTER_FINAL (2).py"
+py "VOLTRIA_TKINTER_FINAL .py"
 ```
 
 El flujo comienza con la pantalla de acceso y continúa hacia el dashboard y los módulos autorizados según el perfil autenticado.

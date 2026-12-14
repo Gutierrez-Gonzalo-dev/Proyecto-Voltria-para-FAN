@@ -1,21 +1,3 @@
--- ============================================================
--- VOLTRIA MVC - CARGA DE DATOS INICIALES Y TRIGGERS
--- Archivo: ddbb_insertar_datos.sql
---
--- Ejecutar despues de ddbb_crear_tablas.sql.
--- Contiene datos de demostracion tomados del SQL original.
--- Ejecutar una sola vez sobre una base recien creada.
---
--- Nota de estructura final:
---   * Los carnets de identidad se guardan en usuario.
---   * Las inscripciones relacionan id_actividad con id_usuario.
---   * Los valores se transformaron siguiendo la migracion incluida
---     en el SQL original; no se pierden las relaciones existentes.
---
--- Los triggers se crean despues de insertar los datos semilla para
--- que la carga inicial no genere registros de auditoria artificiales.
--- ============================================================
-
 USE `voltria_mvc`;
 SET NAMES utf8mb4;
 SET time_zone = "-04:00";

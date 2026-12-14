@@ -1,17 +1,3 @@
--- ============================================================
--- VOLTRIA MVC - CREACION DE BASE DE DATOS Y ESTRUCTURA
--- Archivo: ddbb_crear_tablas.sql
--- Motor compatible: MariaDB / MySQL (InnoDB, utf8mb4)
---
--- Este script crea la estructura final de voltria_mvc.
--- Consolida la migracion incluida en el SQL original:
---   * carnet_identidad queda asociado a usuario.
---   * inscripcion se relaciona con usuario mediante id_usuario.
---
--- Ejecutar una sola vez sobre una base nueva.
--- Luego ejecutar ddbb_insertar_datos.sql.
--- ============================================================
-
 CREATE DATABASE IF NOT EXISTS `voltria_mvc`
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;

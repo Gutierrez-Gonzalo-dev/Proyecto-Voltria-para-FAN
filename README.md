@@ -221,6 +221,9 @@ Las actividades de demostración tienen fechas de noviembre y diciembre de 2026.
 
 
 ## Documentación
+- [BITACORA.md](BITACORA.md)
+- [interfar de las diferente versiones de Voltria](
+- [Scripts base de datos](base_de_datos)
 
 
 

@@ -104,7 +104,7 @@ python -m pip install pymysql bcrypt pillow tkintermapview tkcalendar
 
 ```bash
 git clone
- https://github.com/Gutierrez-Gonzalo-dev/Proyecto-Voltria-para-FAN/tree/main/VOLTRIA
+ https://github.com/Gutierrez-Gonzalo-dev/Proyecto-Voltria-para-FAN/tree/main/VOLTRIA_FINAL
 cd Proyecto-Voltria-para-FAN
    
 2. Abre una terminal en la carpeta extraída.

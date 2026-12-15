@@ -67,8 +67,8 @@ Sistema de voluntariado y capacitaciones para la Fundacion Amigos de la Naturale
 ```text
 VOLTRIA-ECO/
 ├── README.md
-├── VOLTRIA_TKINTER_FINAL (2).py       # Aplicación principal
-├── VOLTRIA_BD_COMPLETA_CORREGIDA(2).sql # Esquema y datos de demostración
+├── VOLTRIA_TKINTER_FINAL (3).py       # Aplicación principal
+├── voltria (4).sql # Esquema y datos de demostración
 ├── VOLTRIA Informe.docx             # Informe académico
 ├── voltria_login_bg.jpg             
 └── voltria_logo.png                 
@@ -119,7 +119,7 @@ cd Proyecto-Voltria-para-FAN
 
 ## Base de datos
 
-La Base de datos se llama `voltria (3)`. El script completo crea la base y sus tablas, carga datos sintéticos e incorpora claves primarias, claves foráneas, índices, restricciones, 25 triggers y una vista de auditoría.
+La Base de datos se llama `voltria (4)`. El script completo crea la base y sus tablas, carga datos sintéticos e incorpora claves primarias, claves foráneas, índices, restricciones, 25 triggers y una vista de auditoría.
 
 ### Importar  la base de datos
 
@@ -176,13 +176,13 @@ Ejemplo en PowerShell (sustituye los valores por los de tu instalación):
 Desde la carpeta del proyecto:
 
 ```bash
-python "VOLTRIA_TKINTER_FINAL .py"
+python "VOLTRIA_TKINTER_FINAL (3).py"
 ```
 
 En Windows también puedes utilizar:
 
 ```powershell
-py "VOLTRIA_TKINTER_FINAL .py"
+py "VOLTRIA_TKINTER_FINAL (3).py"
 ```
 
 El flujo comienza con la pantalla de acceso y continúa hacia el dashboard y los módulos autorizados según el perfil autenticado.
